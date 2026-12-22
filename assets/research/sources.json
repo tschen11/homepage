@@ -32,7 +32,7 @@
     "topic": "Statistical theory",
     "image": "assets/research/statistical-theory.png",
     "source": "https://skoge.folk.ntnu.no/prost/proceedings/ifac2026_IFACWC26_preprints/IFAC26_ContentListMedia_4.html#tha02_09",
-    "paper": "Revisiting the Asymptotic Theory of FIR Model Estimation Under A More Realistic Asymptotic Setup",
+    "paper": "Revisiting the Asymptotic Theory of FIR Model Estimation under a Balanced Asymptotic Setup",
     "page": 4,
     "crop_points": [
       311,
